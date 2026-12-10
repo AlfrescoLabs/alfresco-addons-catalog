@@ -1,0 +1,62 @@
+[
+  {
+    "path": "/AlfrescoLabs/alfresco-addons-catalog",
+    "title": "Overview",
+    "count": 6,
+    "uniques": 6
+  },
+  {
+    "path": "/AlfrescoLabs/alfresco-addons-catalog/blob/main/CONTENT_POLICY.md",
+    "title": "/blob/main/CONTENT_POLICY.md",
+    "count": 3,
+    "uniques": 3
+  },
+  {
+    "path": "/AlfrescoLabs/alfresco-addons-catalog/blob/main/README.md",
+    "title": "/blob/main/README.md",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "path": "/AlfrescoLabs/alfresco-addons-catalog/blob/main/TAKEDOWN.md",
+    "title": "/blob/main/TAKEDOWN.md",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "path": "/AlfrescoLabs/alfresco-addons-catalog/commits/main/CONTENT_POLICY.md",
+    "title": "/commits/main/CONTENT_POLICY.md",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/AlfrescoLabs/alfresco-addons-catalog/commits/main/TAKEDOWN.md",
+    "title": "/commits/main/TAKEDOWN.md",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/AlfrescoLabs/alfresco-addons-catalog/issues/14",
+    "title": "/issues/14",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/AlfrescoLabs/alfresco-addons-catalog/issues/49",
+    "title": "/issues/49",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/AlfrescoLabs/alfresco-addons-catalog/issues/61",
+    "title": "/issues/61",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/AlfrescoLabs/alfresco-addons-catalog/issues/67",
+    "title": "/issues/67",
+    "count": 1,
+    "uniques": 1
+  }
+]
