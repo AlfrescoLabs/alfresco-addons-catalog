@@ -80,6 +80,10 @@ const keywords     = parseList(getField(sections, 'keywords','tags'));
 
 const downloadUrl  = getField(sections, 'download url','download page link','repo url','project url','link');
 const vendor       = getField(sections, 'vendor','author','author vendor name','maintainer','company') || 'Unknown';
+// Only values allowed by the schema enum; anything else (e.g. "_No response_") is left out.
+const VENDOR_TYPES = ['partner', 'customer', 'community'];
+const vendorTypeRaw = getField(sections, 'contributor type', 'vendor type').toLowerCase();
+const vendorType   = VENDOR_TYPES.includes(vendorTypeRaw) ? vendorTypeRaw : '';
 const aboutUrl     = getField(sections, 'about url','website','homepage');
 const about        = (getField(sections, 'about','short pitch') || '');
 
@@ -100,6 +104,7 @@ const fm = {
   keywords,
   download_url: downloadUrl,
   vendor,
+  ...(vendorType && { vendor_type: vendorType }),
   about,
   about_url: aboutUrl,
   draft: false,
