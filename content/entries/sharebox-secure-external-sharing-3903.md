@@ -1,28 +1,14 @@
 ---
-title: ShareBox - Secure External Sharing
-description: 'It is not a secret that Alfresco comes with the ability to share files
-  with external users. However, we figured out that this function doesnâ€™t serve
-  most of the external sharing requirements that users are in need. We believe you''ll
-  see why when you''re done reading this post. Video Demo: https://www.youtube.com/watch?v=Sz2hVH3nhTw
-  Therefore, we built a custom sharing add-on for Alfresco called ShareBox for Alfresco.
-  This blog post provides information on how ShareBox can super-power your Alfresco
-  installation to be the one-stop content hub for your organisation. ShareBox for
-  Alfresco has the following primary features. Secure External Sharing ShareBox is
-  built to be secure. We use a number of industry standard techniques to ensure every
-  access to shared content is secure.'
-screenshots: []
-compatibility:
-- ACS 5.x
-- ACS 6.x
-license: LicenseRef-Proprietary
-keywords:
-- loftux
-- external
-download_url: https://loftux.se/en/products-and-add-ons/alfresco-add-ons/alfresco-sharebox-1
-vendor: Peter Löfgren ‌
-vendor_type: partner
-about: ''
-about_url: https://loftux.se/en/products-and-add-ons/alfresco-add-ons/alfresco-sharebox-1
+title: "Sharebox - Secure External Sharing"
+description: "Sharebox adds secure external sharing to Alfresco. People outside your organization open shared folders and upload files through a personal email link, with no account to create."
+screenshots: ["uploads/sharebox-external-client.png"]
+compatibility: ["ACS 23.x","ACS 25.x","ACS 26.x"]
+license: "LicenseRef-Proprietary"
+keywords: ["external-sharing","security","share","adw","upload","audit","gdpr","collaboration"]
+download_url: "https://loftux.com/products/sharebox/"
+vendor: "Loftux AB"
+vendor_type: "community"
+about: "- **External client:** guests get their own web app for desktop and mobile, including document preview\n- **Internal users:** staff share from Alfresco Share or Alfresco Digital Workspace\n- **Security:** invite links expire and work once, administrators can cap how long a share lasts, and activity is logged for audit\n- **Uploads:** guests can add folders, comments and new document versions\n- **GDPR:** administrators decide how long guests' personal data is kept before removal\n- **Integration:** developers can reach every function through an API\n- **Languages:** English, German, French, Swedish, Danish and Dutch\n- **Editions:** runs on both Community and Enterprise\n\nFunctionality: https://loftux.com/products/sharebox-functionality"
+about_url: "https://loftux.com/products/sharebox/"
 draft: false
----
 ---
