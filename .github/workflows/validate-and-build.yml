@@ -11,6 +11,12 @@ permissions:
   pages: write
   id-token: write
 
+# Runs on main wait for each other in trigger order, so an older build never
+# deploys after a newer one. Pull request runs are cancelled by a newer push.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -38,6 +44,7 @@ jobs:
         with:
           args: --no-progress --accept 200,206 --exclude-mail --max-concurrency 4 --base . .
         continue-on-error: true
+        timeout-minutes: 5
 
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v2
